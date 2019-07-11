@@ -3,4 +3,4 @@
 - Daily Standup 2019/07/05
 - [Daily Standup 2019/07/09](https://github.com/codeableorg/ShiftMe/wiki/Daily-Standup-2019-07-09)
 - [Daily Standup 2019/07/10](https://github.com/codeableorg/ShiftMe/wiki/Daily-Standup-2019-07-10)
-- Daily Standup 2019/07/11
+- [Daily Standup 2019/07/11](https://github.com/codeableorg/ShiftMe/wiki/Daily-Standup-2019-07-11)
