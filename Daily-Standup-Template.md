@@ -5,19 +5,19 @@
 - Marieth
 - DiegoC
 
-**Qué hicieron Ayer?**
+**¿Qué hicieron Ayer?**
 
 - Angie: 
 - Marieth: 
 - DiegoC: 
 
-**Qué harán hoy?**
+**¿Qué harán hoy?**
 
 - Angie: 
 - Marieth: 
 - DiegoC: 
 
-**Algún bloque?**
+**¿Algún bloqueo?**
 
 - Angie: 
 - Marieth: 
